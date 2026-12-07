@@ -1,7 +1,7 @@
 ---
 title: "Running the Red Hat Offline Knowledge Portal"
-date: 2026-08-10
-draft: true
+date: 2026-12-06
+draft: false
 author: "Stephan Michard"
 authorLink: "https://www.stephan.michard.io"
 categories: ["Homelab"]
@@ -23,7 +23,7 @@ The product is positioned for air-gapped environments: secure facilities, closed
 
 RHOKP is one container based on *ubi9/httpd-24* with an *Apache Solr* 9.8 index inside. There is no database to attach, no operator, no second component. According to the release notes it carries more than 10,000 product documents and over 160,000 Knowledgebase articles and solutions. Alongside those you get the Red Hat CVE database, the product errata database, product life cycle pages, the Security Data API in machine-readable JSON, and a selection of Customer Portal pages.
 
-The instance I run reports version 1.2.10 with content extracted on 2026-08-12, and the product index reads like the Red Hat catalog. OpenShift Container Platform, RHEL, Ansible Automation Platform, OpenShift AI and the rest of the AI portfolio. Everything I look up in a normal week is in there, which is the only benchmark I care about.
+The instance I run reports version 1.3.4 with content extracted on 2026-12-1, and the product index reads like the Red Hat catalog. OpenShift Container Platform, RHEL, Ansible Automation Platform, OpenShift AI and the rest of the AI portfolio. Everything I look up in a normal week is in there, which is the only benchmark I care about.
 
 What makes it usable is less obvious than the content count. Links keep working inside the local copy, and the URL paths are the same ones the Customer Portal uses, so only the host differs. Swap the host and you are on the live page. 
 
