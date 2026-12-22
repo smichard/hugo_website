@@ -6,7 +6,7 @@ author: "Stephan Michard"
 authorLink: "https://stephan.michard.io"
 categories: ["Tools"]
 tags: ["cli", "terminal", "ai", "agents", "productivity", "workflow"]
-thumbnail: "/images/posts/post_55/overview.png"
+thumbnail: "/images/posts/post_52/overview.png"
 toc:
   enable: false
 status: RTP
