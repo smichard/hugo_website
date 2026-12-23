@@ -9,7 +9,6 @@ tags: ["cli", "terminal", "ai", "agents", "productivity", "workflow"]
 thumbnail: "/images/posts/post_52/overview.png"
 toc:
   enable: false
-status: RTP
 ---
 
 {{< figure src="/images/posts/post_52/overview.png" title="Herdr with local and remote machines in one sidebar" >}}

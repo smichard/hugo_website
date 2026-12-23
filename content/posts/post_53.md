@@ -1,5 +1,5 @@
 ---
-title: "Sandburg: A Workshop Container for Coding Agents, Running on RunPod"
+title: "Sandburg: A Sandcastle Full of Engineering Tools for Coding Agents"
 date: 2027-01-16
 draft: true
 author: "Stephan Michard"
@@ -9,7 +9,6 @@ tags: ["AI","runpod","mcp","engineering"]
 thumbnail: "/images/posts/post_53/overview.png"
 toc:
   enable: false
-status: RTP
 ---
 
 {{< figure src="/images/posts/post_53/overview.png" title="The Sandburg landing page with links to all running services" >}}
