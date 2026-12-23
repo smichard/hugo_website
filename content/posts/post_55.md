@@ -1,5 +1,5 @@
 ---
-title: "Looking Back on 2026: Agents, Butlers and 250 Trillion Tokens a Week"
+title: "Looking Back on 2026: The Year the Agents Overtook Us"
 date: 2026-12-31
 draft: true
 author: "Stephan Michard"
@@ -11,7 +11,7 @@ toc:
   enable: false
 ---
 
-{{< figure src="/images/posts/post_55/overview.png" title="Weekly tokens on OpenRouter from December 2025 to November 2026, with the previous year in grey - AI generated" >}}
+{{< figure src="/images/posts/post_55/overview.png" title="2026 in numbers: 25 times more tokens, agents ahead of humans, butlers and gardeners, and the workers who worry most - AI generated" >}}
 
 ## Introduction
 
