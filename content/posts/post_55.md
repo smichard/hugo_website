@@ -5,7 +5,7 @@ draft: true
 author: "Stephan Michard"
 authorLink: "https://stephan.michard.io"
 categories: ["Review"]
-tags: ["ai", "agents", "openrouter", "governance"]
+tags: ["ai", "agents", "year-in-review", "openrouter", "governance"]
 thumbnail: "/images/posts/post_55/overview.png"
 toc:
   enable: false
@@ -39,7 +39,7 @@ The timing matches something else that happened at the end of January. *OpenClaw
 
 {{< figure src="/images/posts/post_55/03_openclaw.png" title="Search interest in OpenClaw over the past year - [Source](https://trends.google.com/trends/explore?date=today%2012-m&q=OpenClaw)" >}}
 
-I cannot prove that OpenClaw caused the crossover in OpenRouter's data, and plenty of other agents were in use at the time. But a lot of people in tech, me included, installed a personal agent for the first time in those weeks and left it running. I tried OpenClaw, later deployed it on OpenShift, and settled on *Hermes Agent* for my daily work. I started with Hermes 0.3.0 in March. The current release is v1.0.8, and according to its release notes this patch rolls up 416 merged pull requests since v1.0.7. A patch release with 416 pull requests. For me, that number shows better than any chart what agentic software development has done to release cadence.
+It is impossible to attribute the crossover to OpenClaw exclusively, since plenty of other agent frameworks were introduced at the time. But the OpenClaw moment at the end of January set off a wave of experimentation. A lot of people in tech, me included, installed a personal agent for the first time in those weeks, left it running and started to build workflows around it. At GTC in San Jose in March, Jensen Huang called OpenClaw "the most popular open source project in the history of humanity" and said: "It exceeded what Linux did in 30 years." I tried OpenClaw, later deployed it on OpenShift, and settled on *Hermes Agent* for my daily work. I started with Hermes 0.3.0 in March. Version 1.1.0 came out on 23 December, fifteen days after v1.0.0. According to its release notes, those fifteen days added about 9,880 commits and 2,250 merged pull requests from more than 850 contributors. That is roughly 150 merged pull requests a day. For me, these numbers show, better than any chart what agentic software development has done to release cadence.
 
 ## How OpenRouter Spots an Agent
 
@@ -119,21 +119,24 @@ It is easy to laugh at. The truth is, it can easily happen. The pace of developm
 
 What was missing is AI discernment: the habit of critically judging what an AI produces, how it got there and whether it actually fits your needs, before you trust it or ship it. Handing people AI tools without teaching them this habit leads to moments like this one.
 
+The lesson I take from this: liability stays with the human. We can delegate decisions, but not the responsibility for them.
+
 ## Software Engineering Is Dead, Again
 
 {{< figure src="/images/posts/post_55/14_software_engineering.jpg" title="Software engineering has been declared dead before - [Source](https://lnkd.in/p/eRpYAAKv)" >}}
 
 I want to end the year with a meme. It lists the moments when software engineering was declared dead: the dot-com crash in 2001, offshoring in 2004, website builders in 2006, the 2008 recession, GitHub Copilot in 2021, ChatGPT writing code in 2022, the Big Tech layoffs in 2023, CEOs telling kids not to learn to code in 2024, Claude Code in 2025 and "AI agents replace engineers" in 2026. The line keeps pointing up.
 
-There is a German saying for this: those declared dead live longer. I am convinced AI development will get even faster than it was this year, and that over the next few years we will see things we cannot picture today. Some of it will be for the worse. There will be AI-driven cyberattacks, and some of them will worry us.
+There is a German saying for this: those declared dead live longer. I am convinced AI development will get even faster than it was this year, and that over the next few years we will see things we cannot imagine today. Some of it will be for the worse. There will be AI-driven cyberattacks, and some of them will worry us.
 
-I am still optimistic. The OpenRouter charts show agents taking over more and more work. What stays with us is what those charts cannot count: creativity, the connections between people, empathy, and the judgement to read a text before reading it out loud. If we put our energy there, AI can work in our favour.
+I am still optimistic. The OpenRouter charts show agents taking over more and more work. What stays with us is what those charts cannot count: creativity, the connections between people, empathy, the judgement to read a text before reading it out loud, and the responsibility for what we ship. If we put our energy there, AI can work in our favour.
 
 Happy New Year, and see you in 2027.
 
 ## References
 
 - OpenRouter: State of AI 2026 - [link](https://openrouter.ai/state-of-ai/2026)
+- Analytics India Magazine: Jensen Huang Believes Every Software Company Needs an OpenClaw Strategy - [link](https://analyticsindiamag.com/ai-trends/jensen-huang-believes-every-software-company-needs-an-openclaw-strategy)
 - Nicholas Charriere: Butler agents and gardener agents - [link](https://x.com/nichochar/status/2124545461034033258)
 - Jeff Clarke and John Roese: 2027 Tech Predictions, Welcome To The Age Of Agentic Governance (Dell Technologies BrandVoice on Forbes) - [link](https://www.forbes.com/sites/delltechnologies/2026/12/08/2027-tech-predictions-welcome-to-the-age-of-agentic-governance/)
 - Gallup: Using AI More Does Not Reassure Workers, Managers Do - [link](https://www.gallup.com/workplace/713231/ai-not-reassure-workers-managers-do.aspx)
